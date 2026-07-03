@@ -1,0 +1,10 @@
+Universal Template
+
+if root is None:
+    return 0
+
+left = dfs(root.left)
+
+right = dfs(root.right)
+
+return ?
