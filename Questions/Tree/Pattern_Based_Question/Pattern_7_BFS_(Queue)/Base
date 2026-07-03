@@ -1,0 +1,7 @@
+Universal Template
+
+queue = deque([root])
+
+while queue:
+
+    node = queue.popleft()
